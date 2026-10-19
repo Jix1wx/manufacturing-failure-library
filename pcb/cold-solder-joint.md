@@ -26,6 +26,6 @@
 - D7: FMEA update; solder paste shelf-life monitoring system
 
 ## Related Resources
-- [PCB Cold Solder 8D Guide](https://8d.wiki/article/pcb-cold-solder/)
+- [PCB Cold Solder 8D Guide](https://8d.wiki/failure-cases/pcb/pcb-cold-solder/)
 - [PCBA Cold Solder 8D Case](https://8d.wiki/article/pcba-cold-solder-8d-case/)
-- [Quality Software for Electronics](https://8d.wiki/industries/electronics/)
+- [Quality Software for Electronics](https://8d.wiki/failure-cases/pcb/pcb-cold-solder/)

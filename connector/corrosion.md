@@ -20,5 +20,5 @@
 - 5-Why from corrosion to material/process root cause
 
 ## Related Resources
-- [Connector Corrosion 8D](https://8d.wiki/article/connector-corrosion/)
-- [Electronics Quality Software](https://8d.wiki/industries/electronics/)
+- [Connector Corrosion 8D](https://8d.wiki/failure-cases/connector/connector-corrosion/)
+- [Electronics Quality Software](https://8d.wiki/failure-cases/pcb/pcb-cold-solder/)

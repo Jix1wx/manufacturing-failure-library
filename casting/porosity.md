@@ -20,5 +20,5 @@
 - Solidification simulation review
 
 ## Related Resources
-- [Casting Porosity 8D Guide](https://8d.wiki/failure/casting/casting-porosity/)
+- [Casting Porosity 8D Guide](https://8d.wiki/failure-cases/casting/casting-porosity/)
 - [8D Root Cause Analysis](https://8d.wiki/root-cause-analysis/)

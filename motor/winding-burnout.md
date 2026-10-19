@@ -20,5 +20,5 @@
 - 5-Why from burnout to application/design root cause
 
 ## Related Resources
-- [Motor Bearing Noise Guide](https://8d.wiki/article/motor-bearing-noise/)
-- [Motor Winding Burnt Guide](https://8d.wiki/article/motor-winding-burnt/)
+- [Motor Bearing Noise Guide](https://8d.wiki/failure-cases/motor/motor-bearing-noise/)
+- [Motor Winding Burnt Guide](https://8d.wiki/failure-cases/motor/motor-winding-burnt/)

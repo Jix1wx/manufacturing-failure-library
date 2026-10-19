@@ -26,6 +26,6 @@
 - D7: PM schedule revision; bearing condition monitoring program
 
 ## Related Resources
-- [Motor Bearing Noise 8D](https://8d.wiki/article/motor-bearing-noise/)
-- [Motor Winding Burnt Guide](https://8d.wiki/article/motor-winding-burnt/)
-- [AI Root Cause Analysis](https://8d.wiki/ai-root-cause-analysis/)
+- [Motor Bearing Noise 8D](https://8d.wiki/failure-cases/motor/motor-bearing-noise/)
+- [Motor Winding Burnt Guide](https://8d.wiki/failure-cases/motor/motor-winding-burnt/)
+- [AI Root Cause Analysis](https://8d.wiki/software/root-cause-analysis/)

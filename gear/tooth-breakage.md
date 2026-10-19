@@ -20,5 +20,5 @@
 - 5-Why from breakage to design/process root cause
 
 ## Related Resources
-- [Gear Tooth Breakage Guide](https://8d.wiki/article/gear-tooth-breakage/)
-- [Motor Bearing Noise](https://8d.wiki/article/motor-bearing-noise/)
+- [Gear Tooth Breakage Guide](https://8d.wiki/failure-cases/mechanical/gear-tooth-breakage/)
+- [Motor Bearing Noise](https://8d.wiki/failure-cases/motor/motor-bearing-noise/)

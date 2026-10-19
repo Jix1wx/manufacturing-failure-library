@@ -21,6 +21,6 @@
 - Are repeat defects <2% for closed 8Ds?
 
 ## Related Resources
-- [Supplier Corrective Action Guide](https://8d.wiki/article/supplier-corrective-action/)
+- [Supplier Corrective Action Guide](https://8d.wiki/supplier-corrective-action/)
 - [Supplier Quality Audit Checklist](https://8d.wiki/article/supplier-quality-audit-checklist/)
-- [AI Supplier Quality Management](https://8d.wiki/ai-supplier-quality/)
+- [AI Supplier Quality Management](https://8d.wiki/software/supplier-quality/)

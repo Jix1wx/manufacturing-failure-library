@@ -20,5 +20,5 @@
 - 5-Why from failure to circuit/protection root cause
 
 ## Related Resources
-- [MOSFET Short Circuit Guide](https://8d.wiki/article/mosfet-short-circuit/)
-- [PCB Cold Solder](https://8d.wiki/article/pcb-cold-solder/)
+- [MOSFET Short Circuit Guide](https://8d.wiki/failure-cases/pcb/mosfet-short-circuit/)
+- [PCB Cold Solder](https://8d.wiki/failure-cases/pcb/pcb-cold-solder/)

@@ -22,4 +22,4 @@
 ## Related Resources
 - [PCB Solder Crack Case Study](https://8d.wiki/article/pcb-solder-crack/)
 - [PCBA Cold Solder Case](https://8d.wiki/article/pcba-cold-solder-8d-case/)
-- [Electronics Quality Software](https://8d.wiki/industries/electronics/)
+- [Electronics Quality Software](https://8d.wiki/failure-cases/pcb/pcb-cold-solder/)

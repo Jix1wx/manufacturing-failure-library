@@ -27,5 +27,5 @@
 
 ## Related Resources
 - [EV Battery Pack 8D](https://8d.wiki/article/ev-battery-pack-8d/)
-- [Battery Swelling Guide](https://8d.wiki/failure/battery/battery-swelling/)
-- [Quality Software for Battery](https://8d.wiki/industries/battery/)
+- [Battery Swelling Guide](https://8d.wiki/failure-cases/battery/battery-swelling/)
+- [Quality Software for Battery](https://8d.wiki/failure-cases/battery/battery-swelling/)

@@ -28,6 +28,6 @@
 - D7: FMEA update; supplier quality agreement revision
 
 ## Related Resources
-- [Battery Swelling 8D Guide](https://8d.wiki/failure/battery/battery-swelling/)
+- [Battery Swelling 8D Guide](https://8d.wiki/failure-cases/battery/battery-swelling/)
 - [EV Battery Pack 8D Case Study](https://8d.wiki/article/ev-battery-pack-8d/)
-- [AI Root Cause Analysis](https://8d.wiki/ai-root-cause-analysis/)
+- [AI Root Cause Analysis](https://8d.wiki/software/root-cause-analysis/)
